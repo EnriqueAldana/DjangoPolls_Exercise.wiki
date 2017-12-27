@@ -4,8 +4,29 @@ The Polls Django application is a basic implementation to use this framework.
 
 It is based on tutorial named djangotutorial located [here](https://media.readthedocs.org/pdf/djangotutorial/1.8/djangotutorial.pdf)
 
-
-Spanish notes 
+Screenshots
+<br>
+Login
+<br>
+![Login]( https://github.com/EnriqueAldana/DjangoPolls_Exercise/blob/master/Images/Login.png)
+<br>
+Administration Home
+<br>
+![Administration Home](https://github.com/EnriqueAldana/DjangoPolls_Exercise/blob/master/Images/Administration_Home.png)
+<br>
+Questions List
+<br>
+![QuestionsList](https://github.com/EnriqueAldana/DjangoPolls_Exercise/blob/master/Images/Questions.png)
+<br>
+Adding question
+<br>
+![AddingQuestion](https://github.com/EnriqueAldana/DjangoPolls_Exercise/blob/master/Images/Adding%20question.png)
+<br>
+Validating question
+<br>
+![Validating question](https://github.com/EnriqueAldana/DjangoPolls_Exercise/blob/master/Images/Adding_Validation_Question.png)
+<br>
+### Spanish notes 
 
 Django quick start
 
@@ -107,4 +128,3 @@ Correr el servidor
 python manage.py runserver
 Acceder a la administrracion
 http://localhost:8000/admin/
-
